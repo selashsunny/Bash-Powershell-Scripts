@@ -1,4 +1,4 @@
-# Bash Scripts #
+## Bash Scripts ##
 
 ### Install Anydesk ###
 ```
