@@ -1,5 +1,10 @@
 ## Bash Scripts ##
 
+### Activate Windows / Office ###
+```
+irm https://get.activated.win | iex
+```
+
 ### Install Anydesk ###
 ```
 curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Scripts/blob/main/anydesk-install.sh | sed 's/\r$//' | sudo bash
