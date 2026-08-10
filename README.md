@@ -1,5 +1,11 @@
 ## Bash Scripts ##
 
+### Check System Info ###
+```
+iex (iwr -Uri "https://raw.githubusercontent.com/srlsec/powershell-scripts/refs/heads/main/systeminfo.ps1").Content
+iex (iwr -Uri "https://raw.githubusercontent.com/srlsec/powershell-scripts/refs/heads/main/systeminfo.ps1" -UseBasicParsing).Content
+```
+
 ### Activate Windows / Office ###
 ```
 irm https://get.activated.win | iex
