@@ -2,8 +2,7 @@
 
 ### Check System Info ###
 ```
-iex (iwr -Uri "https://raw.githubusercontent.com/srlsec/powershell-scripts/refs/heads/main/systeminfo.ps1").Content
-iex (iwr -Uri "https://raw.githubusercontent.com/srlsec/powershell-scripts/refs/heads/main/systeminfo.ps1" -UseBasicParsing).Content
+irm https://raw.githubusercontent.com/selashsunny/PC-Hang-Diagnostic/main/PC_Hang_Diagnostic.ps1 | iex
 ```
 
 ### Activate Windows / Office ###
