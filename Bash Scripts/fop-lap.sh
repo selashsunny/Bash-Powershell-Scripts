@@ -13,13 +13,13 @@ apt upgrade -y
 apt install -y curl net-tools
 
 # Install applications
-curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/termius-install.sh | sed 's/\r$//' | bash
-curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/rustdesk-install.sh | sed 's/\r$//' | bash
-curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/teamviewer-install.sh | sed 's/\r$//' | bash
-curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/wireguard-install.sh | sed 's/\r$//' | bash
-curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/libreoffice.sh | sed 's/\r$//' | bash
-curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/net-permission.sh | sed 's/\r$//' | bash
-curl -sSL https://raw.githubusercontent.com/srlsec/bash-scripts/refs/heads/main/brave-browser.sh | sed 's/\r$//' | bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/refs/heads/main/Bash%20Scripts/termius-install.sh | sed 's/\r$//' | bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/refs/heads/main/Bash%20Scripts/rustdesk-install.sh | sed 's/\r$//' | bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/refs/heads/main/Bash%20Scripts/teamviewer-install.sh | sed 's/\r$//' | bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/refs/heads/main/Bash%20Scripts/wireguard-install.sh | sed 's/\r$//' | bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/refs/heads/main/Bash%20Scripts/libreoffice.sh | sed 's/\r$//' | bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/refs/heads/main/Bash%20Scripts/net-permission.sh | sed 's/\r$//' | bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/refs/heads/main/Bash%20Scripts/brave-browser.sh | sed 's/\r$//' | bash
 
 # Create user with prompt
 echo "==== Create New User ===="
