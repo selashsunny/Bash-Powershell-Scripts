@@ -302,6 +302,6 @@ irm https://get.activated.win | iex
 
 | Software | Download Mirror |
 | :--- | :--- |
-| **Adobe Acrobat Reader DC** | [Download via Adobe](https://get.adobe.com/reader/enterprise/) |
+| **Adobe Acrobat Reader DC** | [Download](https://get.adobe.com/reader/enterprise/) |
 | **AnyDesk 5.0.2** | [Download](https://filehippo.com/download_anydesk/5.0.2/) |
 | **Microsoft Office 2019** | [Download](https://officecdn.microsoft.com/pr/492350f6-3a01-4f97-b9c0-c7c6ddf67d60/media/en-us/ProPlus2019Retail.img) |
