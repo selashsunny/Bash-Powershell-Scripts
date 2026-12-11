@@ -351,7 +351,7 @@ irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/
 
 ### Productivity & Security
 
-#### Install MS365
+#### Install Microsoft 365
 ```powershell
 irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-MS365.ps1" | iex
 ```
