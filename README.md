@@ -180,26 +180,64 @@ curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/
 
 ### 💬 Browsers & Communication
 
-| Application | One-Liner Command |
-| :--- | :--- |
-| **Google Chrome** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/chrome-install.sh \| sed 's/\r$//' \| bash` |
-| **Brave Browser** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/brave-browser.sh \| sed 's/\r$//' \| sudo bash` |
-| **Microsoft Teams** | `sudo snap install teams-for-linux` |
-| **Telegram Desktop** | `sudo snap install telegram-desktop` |
-| **Linphone** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/install-linphone.sh \| sed 's/\r$//' \| sudo bash` |
+#### Install Google Chrome
+```bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/chrome-install.sh | sed 's/\r$//' | bash
+```
+
+#### Install Brave Browser
+```bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/brave-browser.sh | sed 's/\r$//' | sudo bash
+```
+
+#### Install Microsoft Teams
+```bash
+sudo snap install teams-for-linux
+```
+
+#### Install Telegram Desktop
+```bash
+sudo snap install telegram-desktop
+```
+
+#### Install Linphone
+```bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/install-linphone.sh | sed 's/\r$//' | sudo bash
+```
 
 ---
 
 ### 💻 Development & Productivity
 
-| Application | One-Liner Command |
-| :--- | :--- |
-| **Docker** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/docker-install.sh \| sudo bash` |
-| **VS Code** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/vscode-install.sh \| sed 's/\r$//' \| sudo bash` |
-| **LibreOffice** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/libreoffice.sh \| sed 's/\r$//' \| sudo bash` |
-| **WPS Office** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/wps-install.sh \| sed 's/\r$//' \| sudo bash` |
-| **MegaCMD** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/megacmd-install.sh \| sudo bash` |
-| **Antigravity** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/antigravity-install.sh \| sed 's/\r$//' \| sudo bash` |
+#### Install Docker
+```bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/docker-install.sh | sudo bash
+```
+
+#### Install VS Code
+```bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/vscode-install.sh | sed 's/\r$//' | sudo bash
+```
+
+#### Install LibreOffice
+```bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/libreoffice.sh | sed 's/\r$//' | sudo bash
+```
+
+#### Install WPS Office
+```bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/wps-install.sh | sed 's/\r$//' | sudo bash
+```
+
+#### Install MegaCMD
+```bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/megacmd-install.sh | sudo bash
+```
+
+#### Install Antigravity
+```bash
+curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/antigravity-install.sh | sed 's/\r$//' | sudo bash
+```
 
 ---
 
@@ -268,33 +306,68 @@ irm https://get.activated.win | iex
 
 ### 🖥️ Remote Access & Terminal Tools (Windows)
 
-| Application | PowerShell One-Liner |
-| :--- | :--- |
-| **AnyDesk** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-AnyDesk.ps1" \| iex` |
-| **UltraViewer** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-UltraViewer.ps1" \| iex` |
-| **RustDesk** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-RustDesk.ps1" \| iex` |
-| **TeamViewer** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-TeamViewer.ps1" \| iex` |
-| **Termius** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Termius.ps1" \| iex` |
+#### Install AnyDesk
+```powershell
+irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-AnyDesk.ps1" | iex
+```
+
+#### Install UltraViewer
+```powershell
+irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-UltraViewer.ps1" | iex
+```
+
+#### Install RustDesk
+```powershell
+irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-RustDesk.ps1" | iex
+```
+
+#### Install TeamViewer
+```powershell
+irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-TeamViewer.ps1" | iex
+```
+
+#### Install Termius
+```powershell
+irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Termius.ps1" | iex
+```
 
 ---
 
 ### 🌐 Browsers (Windows)
 
-| Browser | PowerShell One-Liner |
-| :--- | :--- |
-| **Google Chrome** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Chrome.ps1" \| iex` |
-| **Brave Browser** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Brave.ps1" \| iex` |
-| **Mozilla Firefox** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Firefox.ps1" \| iex` |
+#### Install Google Chrome
+```powershell
+irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Chrome.ps1" | iex
+```
+
+#### Install Brave Browser
+```powershell
+irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Brave.ps1" | iex
+```
+
+#### Install Mozilla Firefox
+```powershell
+irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Firefox.ps1" | iex
+```
 
 ---
 
 ### 🛡️ Productivity & Security
 
-| Software | PowerShell One-Liner |
-| :--- | :--- |
-| **Microsoft 365** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-MS365.ps1" \| iex` |
-| **Quick Heal Internet Security** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-QuickHeal.ps1" \| iex` |
-| **Avast Free Antivirus** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Avast.ps1" \| iex` |
+#### Install Microsoft 365
+```powershell
+irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-MS365.ps1" | iex
+```
+
+#### Install Quick Heal Internet Security
+```powershell
+irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-QuickHeal.ps1" | iex
+```
+
+#### Install Avast Free Antivirus
+```powershell
+irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Avast.ps1" | iex
+```
 
 ---
 
