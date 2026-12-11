@@ -1,30 +1,46 @@
-# Bash & PowerShell Scripts
+<div align="center">
 
-A collection of Bash and PowerShell automation scripts for system administration and software setup.
+# ⚡ Bash & PowerShell Scripts
 
-## Contents
+**A curated collection of one-liner Bash and PowerShell automation scripts for Linux & Windows system administration, networking, and rapid software deployment.**
 
-- [Bash Scripts (Linux)](#bash-scripts-linux)
-  - [System Utilities & Administration](#system-utilities--administration)
-  - [Remote Access & Terminal Tools](#remote-access--terminal-tools)
-  - [Networking & VPN](#networking--vpn)
-  - [Browsers & Communication](#browsers--communication)
-  - [Development & Productivity](#development--productivity)
-  - [Media & Downloads](#media--downloads)
-- [PowerShell Scripts (Windows)](#powershell-scripts-windows)
-  - [System Administration & Maintenance](#system-administration--maintenance)
-  - [Remote Access & Terminal Tools (Windows)](#remote-access--terminal-tools-windows)
-  - [Browsers](#browsers)
-  - [Productivity & Security](#productivity--security)
-  - [Direct Downloads](#direct-downloads)
+[![OS Linux](https://img.shields.io/badge/Linux-Bash-FCC624?style=for-the-badge&logo=linux&logoColor=black)](#-bash-scripts-linux)
+[![OS Windows](https://img.shields.io/badge/Windows-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](#-powershell-scripts-windows)
+[![Repo](https://img.shields.io/badge/GitHub-selashsunny-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/selashsunny/Bash-Powershell-Scripts)
+
+</div>
+
+> [!CAUTION]
+> **Security & Usage Notice:** Many commands below pipe remote scripts directly into `sudo bash` or `iex` (`Invoke-Expression`). Always review the source script before executing it on production systems. Several scripts modify system-level settings, firewall/SMB rules, or install third-party software.
 
 ---
 
-## Bash Scripts (Linux)
+## 📑 Table of Contents
 
-### System Utilities & Administration
+- [🐧 Bash Scripts (Linux)](#-bash-scripts-linux)
+  - [🛠️ System Utilities & Administration](#️-system-utilities--administration)
+  - [🖥️ Remote Access & Terminal Tools](#️-remote-access--terminal-tools)
+  - [🌐 Networking & VPN](#-networking--vpn)
+  - [💬 Browsers & Communication](#-browsers--communication)
+  - [💻 Development & Productivity](#-development--productivity)
+  - [📥 Media & Downloads](#-media--downloads)
+- [🪟 PowerShell Scripts (Windows)](#-powershell-scripts-windows)
+  - [⚙️ System Administration & Maintenance](#️-system-administration--maintenance)
+  - [🖥️ Remote Access & Terminal Tools (Windows)](#️-remote-access--terminal-tools-windows)
+  - [🌐 Browsers](#-browsers)
+  - [🛡️ Productivity & Security](#️-productivity--security)
+  - [📦 Direct Downloads](#-direct-downloads)
 
-#### Install Basic & Essential Tools
+---
+
+## 🐧 Bash Scripts (Linux)
+
+### 🛠️ System Utilities & Administration
+
+<details open>
+<summary><b>Click to expand / collapse commands</b></summary>
+
+#### Install Basic & Essential Tools + LinSSID
 ```bash
 curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/essentials-install.sh | sed 's/\r$//' | sudo bash
 sudo apt install linssid -y
@@ -59,12 +75,12 @@ wget https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/
 wget https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/dialup-create.sh
 ```
 
-#### TFTP Server Installation and Configuration
+#### TFTP Server Installation & Configuration
 ```bash
 curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/tftp-server-setup.sh | sudo bash
 ```
 
-#### Install KVM/QEMU (Virtualization)
+#### Install KVM / QEMU (Virtualization)
 ```bash
 sudo apt update && sudo apt upgrade -y && sudo apt install qemu-kvm libvirt-daemon-system libvirt-clients bridge-utils virt-manager -y && sudo systemctl enable --now libvirtd && sudo usermod -aG libvirt,kvm $USER
 ```
@@ -74,9 +90,14 @@ sudo apt update && sudo apt upgrade -y && sudo apt install qemu-kvm libvirt-daem
 curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/wine-install.sh | sed 's/\r$//' | sudo bash
 ```
 
+</details>
+
 ---
 
-### Remote Access & Terminal Tools
+### 🖥️ Remote Access & Terminal Tools
+
+<details open>
+<summary><b>Click to expand / collapse commands</b></summary>
 
 #### Install Termius
 ```bash
@@ -93,31 +114,25 @@ curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/
 curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/teamviewer-install.sh | sed 's/\r$//' | sudo bash
 ```
 
-**Issue:** Mouse and keyboard input do not work.
-```bash
-sudo nano /etc/gdm3/custom.conf
-# Set the following option:
-WaylandEnable=false
-```
-
 #### Install AnyDesk
 ```bash
 curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/anydesk-install.sh | sed 's/\r$//' | sudo bash
 ```
 
-Disable Wayland if input issues occur:
-```bash
-sudo nano /etc/gdm3/custom.conf
-# Set the following option:
-WaylandEnable=false
-```
+> [!TIP]
+> **Troubleshooting Mouse & Keyboard Input (TeamViewer / AnyDesk):** If remote input stops working on GNOME, disable Wayland in `/etc/gdm3/custom.conf`:
+> ```bash
+> sudo nano /etc/gdm3/custom.conf
+> # Uncomment or set:
+> WaylandEnable=false
+> ```
 
-#### Install MobaXterm (Requires Wine)
+#### Install MobaXterm *(Requires Wine)*
 ```bash
 curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/mobaxterm-install.sh | sed 's/\r$//' | bash
 ```
 
-#### Install Xshell (Requires Wine)
+#### Install Xshell *(Requires Wine)*
 ```bash
 sudo apt install -y megatools
 
@@ -127,16 +142,21 @@ wine Xshell-8.0.0099.exe
 ```
 
 #### Run DWService
-1. Download the installer: https://site009.dwservice.net/app/agent/4/installer/dwagent.sh
-2. Open the Downloads folder, right-click to open a terminal, and run:
+1. Download the installer from [DWService](https://site009.dwservice.net/app/agent/4/installer/dwagent.sh).
+2. Open your `Downloads` directory in a terminal and execute:
 ```bash
 chmod +x dwagent.sh
 ./dwagent.sh
 ```
 
+</details>
+
 ---
 
-### Networking & VPN
+### 🌐 Networking & VPN
+
+<details open>
+<summary><b>Click to expand / collapse commands</b></summary>
 
 #### Install Wireshark
 ```bash
@@ -144,20 +164,18 @@ curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/
 
 sudo dpkg-reconfigure wireshark-common
 sudo usermod -aG wireshark $USER
-# Reboot PC after running the commands above
+# Reboot your PC after running the commands above
 ```
 
 #### Install WireGuard
 ```bash
 curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/wireguard-install.sh | sed 's/\r$//' | sudo bash
 ```
-
-Allow permission to local users:
-```bash
-sudo visudo
-# Add the following line:
-username ALL=(ALL) NOPASSWD: /usr/bin/wg, /usr/bin/wg-quick
-```
+> [!NOTE]
+> **Allow Non-Root Access:** Run `sudo visudo` and append:
+> ```text
+> username ALL=(ALL) NOPASSWD: /usr/bin/wg, /usr/bin/wg-quick
+> ```
 
 #### Install Tailscale VPN
 ```bash
@@ -169,119 +187,88 @@ curl -fsSL https://tailscale.com/install.sh | sh
 curl -fsSL https://pkgs.netbird.io/install.sh | sudo bash
 ```
 
-#### Install Packet Tracer
+#### Install Cisco Packet Tracer
 ```bash
 curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/install-packet-tracer.sh | sed 's/\r$//' | sudo bash
 ```
 
----
-
-### Browsers & Communication
-
-#### Install Google Chrome
-```bash
-curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/chrome-install.sh | sed 's/\r$//' | bash
-```
-
-#### Install Brave Browser
-```bash
-curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/brave-browser.sh | sed 's/\r$//' | sudo bash
-```
-
-#### Microsoft Teams
-```bash
-sudo snap install teams-for-linux
-```
-
-#### Install Telegram
-```bash
-sudo snap install telegram-desktop
-```
-
-#### Install Linphone
-```bash
-curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/install-linphone.sh | sed 's/\r$//' | sudo bash
-```
+</details>
 
 ---
 
-### Development & Productivity
+### 💬 Browsers & Communication
 
-#### Install Docker
-```bash
-curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/docker-install.sh | sudo bash
-```
-
-#### Install VS Code
-```bash
-curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/vscode-install.sh | sed 's/\r$//' | sudo bash
-```
-
-#### Install LibreOffice
-```bash
-curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/libreoffice.sh | sed 's/\r$//' | sudo bash
-```
-
-#### Install WPS Office
-```bash
-curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/wps-install.sh | sed 's/\r$//' | sudo bash
-```
-
-#### Install MegaCMD
-```bash
-curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/megacmd-install.sh | sudo bash
-```
-
-#### Install Antigravity
-```bash
-curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/antigravity-install.sh | sed 's/\r$//' | sudo bash
-```
+| Application | Installation Command |
+| :--- | :--- |
+| **Google Chrome** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/chrome-install.sh \| sed 's/\r$//' \| bash` |
+| **Brave Browser** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/brave-browser.sh \| sed 's/\r$//' \| sudo bash` |
+| **Microsoft Teams** | `sudo snap install teams-for-linux` |
+| **Telegram Desktop** | `sudo snap install telegram-desktop` |
+| **Linphone** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/install-linphone.sh \| sed 's/\r$//' \| sudo bash` |
 
 ---
 
-### Media & Downloads
+### 💻 Development & Productivity
 
-#### Install IDM
-- Repository: https://github.com/tazihad/idm-linux
-
-#### Install Spotify (Crack)
-- Repository: https://github.com/SpotX-Official/SpotX-Bash
+| Application | Installation Command |
+| :--- | :--- |
+| **Docker** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/docker-install.sh \| sudo bash` |
+| **VS Code** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/vscode-install.sh \| sed 's/\r$//' \| sudo bash` |
+| **LibreOffice** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/libreoffice.sh \| sed 's/\r$//' \| sudo bash` |
+| **WPS Office** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/wps-install.sh \| sed 's/\r$//' \| sudo bash` |
+| **MegaCMD** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/megacmd-install.sh \| sudo bash` |
+| **Antigravity** | `curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/antigravity-install.sh \| sed 's/\r$//' \| sudo bash` |
 
 ---
 
-## PowerShell Scripts (Windows)
+### 📥 Media & Downloads
 
-### System Administration & Maintenance
+| Tool | External Repository |
+| :--- | :--- |
+| **IDM (Linux)** | [tazihad/idm-linux](https://github.com/tazihad/idm-linux) |
+| **Spotify (SpotX)** | [SpotX-Official/SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash) |
 
-#### PowerShell Policy Execution Bypass
-```powershell
-Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
-```
+---
+
+## 🪟 PowerShell Scripts (Windows)
+
+> [!IMPORTANT]
+> **Prerequisite:** Run PowerShell **as Administrator** and allow local/remote script execution if needed:
+> ```powershell
+> Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+> ```
+
+### ⚙️ System Administration & Maintenance
+
+<details open>
+<summary><b>Click to expand / collapse commands</b></summary>
 
 #### Check System Info
 ```powershell
-# Min
+# Minimal Overview
 irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/sysinfo-min.ps1" | iex
 
-# Max
+# Full Detailed Report
 irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/systeminfo.ps1" | iex
 ```
 
-#### Clear Caches, Optimize Memory and Free Disk Space
+#### Clear Caches, Optimize Memory & Free Disk Space
 ```powershell
+# Clear Caches
 irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Clear-Caches.ps1" | iex
 & ([scriptblock]::Create((irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Clear-Caches.ps1"))) -Preview -All
 
+# Optimize Memory
 irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Optimize-Memory.ps1" | iex
 & ([scriptblock]::Create((irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Optimize-Memory.ps1"))) -ClearClipboard
 
+# Free Disk Space
 irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Free-DiskSpace.ps1" | iex
 & ([scriptblock]::Create((irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Clear-Caches.ps1"))) -All
 & ([scriptblock]::Create((irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Free-DiskSpace.ps1"))) -DiskCleanup -ComponentCleanup
 ```
 
-#### Allow Insecure Guest Logons
-Run PowerShell as Administrator:
+#### Allow Insecure Guest Logons (SMB)
 ```powershell
 Set-SmbClientConfiguration -EnableInsecureGuestLogons $true -Force
 Set-SmbClientConfiguration -RequireSecuritySignature $false -Force
@@ -298,85 +285,47 @@ irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/
 irm https://get.activated.win | iex
 ```
 
----
-
-### Remote Access & Terminal Tools (Windows)
-
-#### Install AnyDesk
-```powershell
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-AnyDesk.ps1" | iex
-```
-
-#### Install UltraViewer
-```powershell
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-UltraViewer.ps1" | iex
-```
-
-#### Install RustDesk
-```powershell
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-RustDesk.ps1" | iex
-```
-
-#### Install TeamViewer
-```powershell
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-TeamViewer.ps1" | iex
-```
-
-#### Install Termius
-```powershell
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Termius.ps1" | iex
-```
+</details>
 
 ---
 
-### Browsers
+### 🖥️ Remote Access & Terminal Tools (Windows)
 
-#### Install Google Chrome
-```powershell
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Chrome.ps1" | iex
-```
-
-#### Install Brave
-```powershell
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Brave.ps1" | iex
-```
-
-#### Install Firefox Browser
-```powershell
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Firefox.ps1" | iex
-```
+| Application | PowerShell One-Liner |
+| :--- | :--- |
+| **AnyDesk** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-AnyDesk.ps1" \| iex` |
+| **UltraViewer** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-UltraViewer.ps1" \| iex` |
+| **RustDesk** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-RustDesk.ps1" \| iex` |
+| **TeamViewer** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-TeamViewer.ps1" \| iex` |
+| **Termius** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Termius.ps1" \| iex` |
 
 ---
 
-### Productivity & Security
+### 🌐 Browsers
 
-#### Install Microsoft 365
-```powershell
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-MS365.ps1" | iex
-```
-
-#### Install Quick Heal Internet Security Essentials
-```powershell
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-QuickHeal.ps1" | iex
-```
-
-#### Install Avast Free Antivirus
-```powershell
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Avast.ps1" | iex
-```
+| Browser | PowerShell One-Liner |
+| :--- | :--- |
+| **Google Chrome** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Chrome.ps1" \| iex` |
+| **Brave Browser** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Brave.ps1" \| iex` |
+| **Mozilla Firefox** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Firefox.ps1" \| iex` |
 
 ---
 
-### Direct Downloads
+### 🛡️ Productivity & Security
 
-#### Download Adobe Acrobat Reader DC 2019
-- https://mega.nz/file/0XxkwZza#wPUfE4lAoAsw9tn_0yvqgOwU2jVC8z0os91LP5-B3ks
+| Software | PowerShell One-Liner |
+| :--- | :--- |
+| **Microsoft 365** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-MS365.ps1" \| iex` |
+| **Quick Heal Internet Security** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-QuickHeal.ps1" \| iex` |
+| **Avast Free Antivirus** | `irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/Install-Avast.ps1" \| iex` |
 
-#### Download AnyDesk 5.0.2
-- https://mega.nz/file/cSgFDbQA#Tj_Z-kuCVlJ3gTnAgQzd6QAdBiPBAGi41r4y1bkhrvM
+---
 
-#### Download Termius Horizontal Tabs
-- https://mega.nz/file/xL40mYzR#SqnzyOMaepm8yPozbZ0GFfBcJyDToxuoY7WxT0WJ9G4
+### 📦 Direct Downloads
 
-#### Download MS Office 2019
-- https://mega.nz/file/AawWAJLa#3ta2qQT3T9do6JW9tEps3xEsadB25rMy_WA0LWLymJg
+| Software | Download Link |
+| :--- | :--- |
+| **Adobe Acrobat Reader DC 2019** | [Download via Mega.nz](https://mega.nz/file/0XxkwZza#wPUfE4lAoAsw9tn_0yvqgOwU2jVC8z0os91LP5-B3ks) |
+| **AnyDesk 5.0.2** | [Download via Mega.nz](https://mega.nz/file/cSgFDbQA#Tj_Z-kuCVlJ3gTnAgQzd6QAdBiPBAGi41r4y1bkhrvM) |
+| **Termius (Horizontal Tabs)** | [Download via Mega.nz](https://mega.nz/file/xL40mYzR#SqnzyOMaepm8yPozbZ0GFfBcJyDToxuoY7WxT0WJ9G4) |
+| **Microsoft Office 2019** | [Download via Mega.nz](https://mega.nz/file/AawWAJLa#3ta2qQT3T9do6JW9tEps3xEsadB25rMy_WA0LWLymJg) |
