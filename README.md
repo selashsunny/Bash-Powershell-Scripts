@@ -54,7 +54,8 @@ sudo ./user-operations.sh
 
 #### Check System Information
 ```bash
-curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Bash%20Scripts/systeminfo.sh | sudo bash
+git clone https://github.com/selashsunny/PC-Hang-Diagnostic.git
+cd PC-Hang-Diagnostic
 ```
 
 #### Allow IP Change Permission to Users
@@ -206,8 +207,8 @@ curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/
 
 | Tool | Repository |
 | :--- | :--- |
-| **IDM (Linux)** | [tazihad/idm-linux](https://github.com/tazihad/idm-linux) |
-| **Spotify (SpotX)** | [SpotX-Official/SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash) |
+| **IDM Clone (Linux And Windows)** | [Prism-Download-Manager](https://github.com/FortoGraphy/prism-download-manager) |
+| **Spotify (SpotX)** | [SpotX-Bash](https://github.com/SpotX-Official/SpotX-Bash) |
 
 ---
 
@@ -224,10 +225,10 @@ curl -sSL https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/
 #### Check System Info
 ```powershell
 # Minimal Overview
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/sysinfo-min.ps1" | iex
+irm https://raw.githubusercontent.com/selashsunny/PC-Hang-Diagnostic/main/PC_Hang_Diagnostic.ps1 | iex
 
 # Full Detailed Report
-irm "https://raw.githubusercontent.com/selashsunny/Bash-Powershell-Scripts/main/Powershell%20Scripts/systeminfo.ps1" | iex
+irm https://raw.githubusercontent.com/selashsunny/PC-Hang-Diagnostic/main/PC_Hang_Diagnostic.ps1 | iex
 ```
 
 #### Clear Caches, Optimize Memory & Free Disk Space
@@ -301,7 +302,6 @@ irm https://get.activated.win | iex
 
 | Software | Download Mirror |
 | :--- | :--- |
-| **Adobe Acrobat Reader DC 2019** | [Download via Mega.nz](https://mega.nz/file/0XxkwZza#wPUfE4lAoAsw9tn_0yvqgOwU2jVC8z0os91LP5-B3ks) |
-| **AnyDesk 5.0.2** | [Download via Mega.nz](https://mega.nz/file/cSgFDbQA#Tj_Z-kuCVlJ3gTnAgQzd6QAdBiPBAGi41r4y1bkhrvM) |
-| **Termius *(Horizontal Tabs)*** | [Download via Mega.nz](https://mega.nz/file/xL40mYzR#SqnzyOMaepm8yPozbZ0GFfBcJyDToxuoY7WxT0WJ9G4) |
-| **Microsoft Office 2019** | [Download via Mega.nz](https://mega.nz/file/AawWAJLa#3ta2qQT3T9do6JW9tEps3xEsadB25rMy_WA0LWLymJg) |
+| **Adobe Acrobat Reader DC** | [Download via Adobe](https://get.adobe.com/reader/enterprise/) |
+| **AnyDesk 5.0.2** | [Download](https://filehippo.com/download_anydesk/5.0.2/) |
+| **Microsoft Office 2019** | [Download](https://officecdn.microsoft.com/pr/492350f6-3a01-4f97-b9c0-c7c6ddf67d60/media/en-us/ProPlus2019Retail.img) |
